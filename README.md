@@ -1,6 +1,6 @@
 # Mohammad Wais Mayar Portfolio
 
-A personal portfolio website for **Mohammad Wais Mayar**, focused on thoughtful software, data, and practical web experiences.
+A personal portfolio website for **Mohammad Wais Mayar**, focused on research, web development, and QA automation.
 
 ## Live Website
 
@@ -9,8 +9,10 @@ A personal portfolio website for **Mohammad Wais Mayar**, focused on thoughtful 
 ## Included Sections
 
 - Introduction and personal profile
+- Research projects: National Solidarity Program, Afghan Mortality Survey, Parliamentary Political Survey, and market research
 - Selected work
-- Data and web experience interests
+- Research, web development, and QA automation focus areas
+- Three QA test plans with app screenshots and scenario reports (`qa-reports.html`)
 - About section
 - Contact details
 
@@ -18,6 +20,10 @@ A personal portfolio website for **Mohammad Wais Mayar**, focused on thoughtful 
 
 - `index.html` - Portfolio page structure and content
 - `styles.css` - Responsive layout, typography, colors, and visual styles
+- `qa-reports.html` - Proposed QA scenarios for Aster House, Sola, and North Line Motors
+- `qa-reports.css` - QA project cards and report-page styles
+
+The QA reports are test plans, not executed automation results. All test cases are labeled **Not run** until an automation suite is implemented and run.
 
 ## Run Locally
 

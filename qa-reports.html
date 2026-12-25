@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Proposed QA automation test plans for Aster House, Sola, and North Line Motors.">
+  <title>QA Test Plans | Mohammad Wais Mayar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="qa-reports.css">
+</head>
+<body class="qa-report-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Back to Mohammad Wais Mayar portfolio">MWM<span>.</span></a>
+    <nav aria-label="Primary navigation"><a href="index.html#qa-projects">QA projects</a><a href="index.html#work">Work</a></nav>
+    <a class="header-action" href="index.html#contact">Let's talk <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="qa-report-main">
+    <section class="qa-report-intro">
+      <p class="eyebrow">Quality assurance / Portfolio reports</p>
+      <h1>Test plans.<br><em>Clear evidence.</em></h1>
+      <p>These reports outline browser-automation scenarios for three portfolio apps. The screenshots show the apps' interfaces, not test-run evidence. No automated run has been executed yet, so every scenario is honestly labeled <strong>Not run</strong>.</p>
+      <div class="report-legend"><span class="report-status">Plan · Not run</span><span>Suggested runner: Playwright</span></div>
+    </section>
+
+    <nav class="report-nav" aria-label="Test reports">
+      <a href="#aster-house">01 Aster House</a>
+      <a href="#sola">02 Sola</a>
+      <a href="#north-line">03 North Line Motors</a>
+    </nav>
+
+    <section class="qa-report" id="aster-house" aria-labelledby="aster-title">
+      <div class="report-heading">
+        <div><p class="eyebrow">Report 01 / Hotel operations</p><h2 id="aster-title">Aster House</h2></div>
+        <span class="report-status">Plan · Not run</span>
+      </div>
+      <div class="report-content">
+        <figure class="report-screenshot">
+          <img src="assets/screenshots/aster-house-dashboard.png" alt="Aster House dashboard with occupancy, arrivals, and room status">
+          <figcaption>Application screenshot · Aster House operations dashboard</figcaption>
+        </figure>
+        <div class="report-details">
+          <p>Scope: core front-desk reservation and room-status journeys, including required-field validation.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Case</th><th>Scenario</th><th>Expected result</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>AH-01</td><td>Create reservation with valid guest details</td><td>Reservation is added and visible in the arrivals workflow.</td><td>Not run</td></tr>
+              <tr><td>AH-02</td><td>Submit reservation with guest name missing</td><td>Submission is blocked and the required field is identified.</td><td>Not run</td></tr>
+              <tr><td>AH-03</td><td>Open the reservation form and dismiss it</td><td>Dialog opens and closes without creating a booking.</td><td>Not run</td></tr>
+              <tr><td>AH-04</td><td>Inspect room-status summary</td><td>Room categories and totals are visible and readable.</td><td>Not run</td></tr>
+            </tbody>
+          </table></div>
+          <a class="qa-report-link" href="../hotel%20management%20web%20appp/index.html" target="_blank" rel="noreferrer">Open Aster House app <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="report-screenshot report-screenshot-secondary">
+        <img src="assets/screenshots/aster-house-reservation-dialog.png" alt="Aster House new reservation dialog screenshot">
+        <figcaption>Application screenshot · Reservation dialog</figcaption>
+      </figure>
+    </section>
+
+    <section class="qa-report" id="sola" aria-labelledby="sola-title">
+      <div class="report-heading">
+        <div><p class="eyebrow">Report 02 / Restaurant operations</p><h2 id="sola-title">Sola</h2></div>
+        <span class="report-status">Plan · Not run</span>
+      </div>
+      <div class="report-content">
+        <figure class="report-screenshot">
+          <img src="assets/screenshots/sola-dashboard.png" alt="Sola dashboard showing restaurant service and operations">
+          <figcaption>Application screenshot · Sola operations dashboard</figcaption>
+        </figure>
+        <div class="report-details">
+          <p>Scope: sign-in form validation, key workspace navigation, and core order and reservation journeys.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Case</th><th>Scenario</th><th>Expected result</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>SO-01</td><td>Open sign-in with required fields empty</td><td>Required fields are enforced before submission.</td><td>Not run</td></tr>
+              <tr><td>SO-02</td><td>Navigate between overview, menu, orders, and reservations</td><td>Each destination opens with its matching navigation state.</td><td>Not run</td></tr>
+              <tr><td>SO-03</td><td>Open the orders workspace</td><td>Orders view loads and displays order information.</td><td>Not run</td></tr>
+              <tr><td>SO-04</td><td>Open the reservations workspace</td><td>Reservation view loads with its key controls available.</td><td>Not run</td></tr>
+            </tbody>
+          </table></div>
+          <a class="qa-report-link" href="../second%20project%20resturant%20%20web%20app/index.html" target="_blank" rel="noreferrer">Open Sola app <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="qa-report" id="north-line" aria-labelledby="north-title">
+      <div class="report-heading">
+        <div><p class="eyebrow">Report 03 / Vehicle dealership</p><h2 id="north-title">North Line Motors</h2></div>
+        <span class="report-status">Plan · Not run</span>
+      </div>
+      <div class="report-content">
+        <figure class="report-screenshot">
+          <img src="assets/screenshots/north-line-motors.png" alt="North Line Motors dealership inventory interface">
+          <figcaption>Application screenshot · North Line Motors</figcaption>
+        </figure>
+        <div class="report-details">
+          <p>Scope: inventory visibility, vehicle search and filtering, and navigation to vehicle details.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Case</th><th>Scenario</th><th>Expected result</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>NL-01</td><td>Load the vehicle inventory view</td><td>Inventory view loads with vehicle listings visible.</td><td>Not run</td></tr>
+              <tr><td>NL-02</td><td>Search for a matching vehicle</td><td>Results reflect the search term, with an empty state for no match.</td><td>Not run</td></tr>
+              <tr><td>NL-03</td><td>Apply an available inventory filter</td><td>Visible listings update to match the selected filter.</td><td>Not run</td></tr>
+              <tr><td>NL-04</td><td>Open a vehicle details view</td><td>Selected vehicle information is displayed and can be revisited.</td><td>Not run</td></tr>
+            </tbody>
+          </table></div>
+          <a class="qa-report-link" href="../fist%20car%20deeler%20ship%20%20desk%20top%20app/index.html" target="_blank" rel="noreferrer">Open North Line Motors app <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a href="index.html#qa-projects">← Back to QA projects</a><span>Mohammad Wais Mayar · QA test plans</span></footer>
+</body>
+</html>
